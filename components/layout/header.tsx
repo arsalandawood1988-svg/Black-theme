@@ -23,13 +23,19 @@ export function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
       <nav className="container-custom">
         <div className="flex items-center justify-between h-20">
+
+          {/* Logo */}
           <Link href="/" className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-navy-500 to-navy-700 flex items-center justify-center">
-              <Heart className="w-6 h-6 text-gold-400 fill-gold-400" />
+            <div className="w-12 h-12 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center">
+              <Heart className="w-6 h-6 text-white fill-white" />
             </div>
             <div>
-              <h1 className="font-display text-xl font-semibold text-navy-800">Marhaba</h1>
-              <p className="text-xs text-gray-500 -mt-1">Marriage Organization</p>
+              <h1 className="font-display text-xl font-semibold text-navy-800">
+                Marhaba Marriage
+              </h1>
+              <p className="text-xs text-gray-500 -mt-1">
+                Trusted Matrimonial Platform
+              </p>
             </div>
           </Link>
 
@@ -66,7 +72,7 @@ export function Header() {
                   <Button variant="ghost">Sign In</Button>
                 </Link>
                 <Link href="/register">
-                  <Button className="bg-navy-600 hover:bg-navy-700 text-white">
+                  <Button className="bg-gold-500 hover:bg-gold-600 text-navy-900 font-semibold">
                     Register Free
                   </Button>
                 </Link>
@@ -101,21 +107,30 @@ export function Header() {
                   {item.name}
                 </Link>
               ))}
+
               <div className="flex flex-col gap-3 pt-4 border-t border-gray-100">
                 {user ? (
                   <>
                     <Link href="/dashboard" onClick={() => setMobileMenuOpen(false)}>
-                      <Button variant="outline" className="w-full">Dashboard</Button>
+                      <Button variant="outline" className="w-full">
+                        Dashboard
+                      </Button>
                     </Link>
-                    <Button onClick={signOut} variant="ghost" className="w-full">Sign Out</Button>
+                    <Button onClick={signOut} variant="ghost" className="w-full">
+                      Sign Out
+                    </Button>
                   </>
                 ) : (
                   <>
                     <Link href="/login" onClick={() => setMobileMenuOpen(false)}>
-                      <Button variant="ghost" className="w-full">Sign In</Button>
+                      <Button variant="ghost" className="w-full">
+                        Sign In
+                      </Button>
                     </Link>
                     <Link href="/register" onClick={() => setMobileMenuOpen(false)}>
-                      <Button className="w-full bg-navy-600 hover:bg-navy-700">Register Free</Button>
+                      <Button className="w-full bg-gold-500 hover:bg-gold-600 text-navy-900 font-semibold">
+                        Register Free
+                      </Button>
                     </Link>
                   </>
                 )}

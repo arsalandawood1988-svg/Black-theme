@@ -12,7 +12,7 @@ export function Hero() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.pexels.com/photos/3769138/pexels-photo-3769138.jpeg?auto=compress&cs=tinysrgb&w=1920')`,
+            backgroundImage: `url('https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg?auto=compress&cs=tinysrgb&w=1920')`,
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-navy-900/95 via-navy-800/90 to-navy-900/80" />
@@ -25,7 +25,7 @@ export function Hero() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-gold-500/20 border border-gold-500/30 rounded-full px-4 py-2 mb-8">
             <span className="w-2 h-2 rounded-full bg-gold-400 animate-pulse" />
-            <span className="text-gold-300 text-sm font-medium">Pakistan&apos;s #1 Matrimonial Platform</span>
+            <span className="text-gold-300 text-sm font-medium">Marhaba Marriage Organization | Trusted Matrimonial Service</span>
           </div>
 
           {/* Heading */}
@@ -34,8 +34,8 @@ export function Hero() {
           </h1>
 
           <p className="text-lg text-gray-300 mb-8 leading-relaxed max-w-2xl">
-            Join thousands of families who found their perfect match through Marhaba Marriage Organization.
-            Your journey to a blessed union begins here.
+            Marhaba Marriage Organizations helps you find a respectful and compatible life partner according to your values and traditions.
+            Start your journey towards a happy and blessed marriage today.
           </p>
 
           {/* CTA Buttons */}
